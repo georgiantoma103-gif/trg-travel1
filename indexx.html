@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRG Travel</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header>
+    <div class="logo">
+      <img src="logo.png" alt="TRG Travel Logo">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#destinatii">Destinații</a></li>
+        <li><a href="#rezervare">Rezervare</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Descoperă lumea cu TRG Travel</h1>
+    <p>Experiențe de lux pentru călătorii de neuitat</p>
+    <a href="#rezervare" class="btn">Rezervă acum</a>
+  </section>
+
+  <!-- Destinatii -->
+  <section id="destinatii" class="section">
+    <h2>Destinații de lux</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="images/bali.jpg" alt="Bali">
+        <h3>Bali</h3>
+        <p>Plaje exotice și resorturi de lux</p>
+      </div>
+      <div class="card">
+        <img src="images/maldives.jpg" alt="Maldives">
+        <h3>Maldives</h3>
+        <p>Apă turcoaz și vile private pe apă</p>
+      </div>
+      <div class="card">
+        <img src="images/paris.jpg" alt="Paris">
+        <h3>Paris</h3>
+        <p>Eleganță și cultură într-un city break</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rezervare -->
+  <section id="rezervare" class="section form-section">
+    <h2>Rezervare</h2>
+    <form>
+      <input type="text" placeholder="Nume" required>
+      <input type="email" placeholder="Email" required>
+      <input type="date" placeholder="Data călătoriei" required>
+      <button type="submit">Trimite</button>
+    </form>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section form-section">
+    <h2>Contact</h2>
+    <form>
+      <input type="text" placeholder="Nume" required>
+      <input type="email" placeholder="Email" required>
+      <textarea placeholder="Mesajul tău" required></textarea>
+      <button type="submit">Trimite</button>
+    </form>
+    <p>Email: contact@trgtravel.com | Telefon: +40 123 456 789</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 TRG Travel. Toate drepturile rezervate.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
